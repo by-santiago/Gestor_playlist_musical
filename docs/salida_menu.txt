@@ -1,0 +1,252 @@
+"C:\Users\Ricardo\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin\java.exe" "-javaagent:D:\IntelliJ IDEA 2026.2.0.1\lib\idea_rt.jar=61189" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\IngIAyBigData\Programacion\JAVA-intelliji\Gestor_playlist_musical\out\production\Gestor_playlist_musical Main
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 2
+Id: 1
+Título: Pedro Navaja
+Artista: Ruben Blades
+Duración (segundos): 420
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 2
+Id: 2
+Título: La vida es un Carnaval
+Artista: Celia Cruz
+Duración (segundos): 240
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 1
+Id: 3
+Título: El Cantante
+Artista: Hector Lavoe
+Duración (segundos): 540
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 10
+  1. [id=3] "El Cantante" - Hector Lavoe (9:00) [CABEZA]
+▶ 2. [id=1] "Pedro Navaja" - Ruben Blades (7:00)
+  3. [id=2] "La vida es un Carnaval" - Celia Cruz (4:00) [COLA]
+Total: 3 canciones | Duración: 20:00
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 3
+Posición (1..4): 2
+Id: 4
+Título: Quimbara
+Artista: Celia Cruz
+Duración (segundos): 200
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 4
+Id de la canción de referencia: 2
+Id: 5
+Título: Periodico de ayer
+Artista: Hector Lavoe
+Duración (segundos): 300
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 4
+Id de la canción de referencia: 3
+Id: 6
+Título: Aguanile
+Artista: Marc Antony
+Duración (segundos): 360
+Operación realizada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 10
+  1. [id=3] "El Cantante" - Hector Lavoe (9:00) [CABEZA]
+  2. [id=6] "Aguanile" - Marc Antony (6:00)
+  3. [id=4] "Quimbara" - Celia Cruz (3:20)
+▶ 4. [id=1] "Pedro Navaja" - Ruben Blades (7:00)
+  5. [id=2] "La vida es un Carnaval" - Celia Cruz (4:00)
+  6. [id=5] "Periodico de ayer" - Hector Lavoe (5:00) [COLA]
+Total: 6 canciones | Duración: 34:20
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 5
+Título: carnaval
+Posición 5: [id=2] "La vida es un Carnaval" - Celia Cruz (4:00)
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 11
+Reproducción reiniciada.
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 9
+Ahora suena: [id=6] "Aguanile" - Marc Antony (6:00)
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 9
+Ahora suena: [id=4] "Quimbara" - Celia Cruz (3:20)
+
+===== GESTOR DE PLAYLIST =====
+1. Reproducir siguiente (insertar al inicio)
+2. Agregar a la cola (insertar al final)
+3. Insertar en una posición
+4. Insertar después de una canción (por id)
+5. Buscar por título
+6. Buscar por artista
+7. Eliminar por id
+8. Eliminar por título
+9. Avanzar a la siguiente canción
+10. Mostrar lista y duración total
+11. Reiniciar reproducción
+0. Salir
+Opción: 10
+  1. [id=3] "El Cantante" - Hector Lavoe (9:00) [CABEZA]
+  2. [id=6] "Aguanile" - Marc Antony (6:00)
+▶ 3. [id=4] "Quimbara" - Celia Cruz (3:20)
+  4. [id=1] "Pedro Navaja" - Ruben Blades (7:00)
+  5. [id=2] "La vida es un Carnaval" - Celia Cruz (4:00)
+  6. [id=5] "Periodico de ayer" - Hector Lavoe (5:00) [COLA]
+Total: 6 canciones | Duración: 34:20

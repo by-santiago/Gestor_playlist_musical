@@ -1,0 +1,162 @@
+"C:\Users\Ricardo\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin\java.exe" "-javaagent:D:\IntelliJ IDEA 2026.2.0.1\lib\idea_rt.jar=57187" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\IngIAyBigData\Programacion\JAVA-intelliji\Gestor_playlist_musical\out\production\Gestor_playlist_musical PruebasListaReproduccion
+===== CASOS DE PRUEBA: GESTOR DE PLAYLIST (SALSA CLASICA) =====
+
+Caso 1: Lista vacia: eliminarPorId(1)
+   Esperado: null
+   Obtenido: null
+   Resultado: OK
+
+Caso 2: Lista vacia: avanzar()
+   Esperado: null
+   Obtenido: null
+   Resultado: OK
+
+Caso 3: Lista vacia: duracion total
+   Esperado: 0 canciones, 0:00
+   Obtenido: 0 canciones, 0:00
+   Resultado: OK
+
+Caso 4: Agregar al final 'Pedro Navaja' en lista vacia (cabeza = cola)
+   Esperado: cabeza=Pedro Navaja, cola=Pedro Navaja
+   Obtenido: cabeza=Pedro Navaja, cola=Pedro Navaja
+   Resultado: OK
+
+Caso 5: Agregar al final 'La Vida Es un Carnaval'
+   Esperado: Pedro Navaja > La Vida Es un Carnaval
+   Obtenido: Pedro Navaja > La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 6: Reproducir siguiente (inicio): 'El Cantante'
+   Esperado: El Cantante > Pedro Navaja > La Vida Es un Carnaval
+   Obtenido: El Cantante > Pedro Navaja > La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 7: Duracion total (540 + 420 + 240 s)
+   Esperado: 3 canciones, 20:00
+   Obtenido: 3 canciones, 20:00
+   Resultado: OK
+
+Caso 8: Insertar 'Quimbara' en la posicion 2 (entre dos nodos)
+   Esperado: El Cantante > Quimbara > Pedro Navaja > La Vida Es un Carnaval
+   Obtenido: El Cantante > Quimbara > Pedro Navaja > La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 9: Insertar 'Periodico de Ayer' despues de la cola (id 2): la cola se actualiza
+   Esperado: cola=Periodico de Ayer
+   Obtenido: cola=Periodico de Ayer
+   Resultado: OK
+
+Caso 10: Insertar 'Aguanile' despues de la cabeza (id 3)
+   Esperado: El Cantante > Aguanile > Quimbara > Pedro Navaja > La Vida Es un Carnaval > Periodico de Ayer
+   Obtenido: El Cantante > Aguanile > Quimbara > Pedro Navaja > La Vida Es un Carnaval > Periodico de Ayer
+   Resultado: OK
+
+Caso 11: Id repetido: agregar de nuevo id 1
+   Esperado: false
+   Obtenido: false
+   Resultado: OK
+
+Caso 12: Posicion invalida: 0 y 99
+   Esperado: false,false
+   Obtenido: false,false
+   Resultado: OK
+
+Caso 13: Referencia inexistente: insertar despues del id 99
+   Esperado: false
+   Obtenido: false
+   Resultado: OK
+
+Caso 14: Buscar por artista 'Lavoe' (posiciones)
+   Esperado: 1,2,6
+   Obtenido: 1,2,6
+   Resultado: OK
+
+Caso 15: Buscar por titulo 'carnaval' (minusculas)
+   Esperado: 5
+   Obtenido: 5
+   Resultado: OK
+
+Caso 16: Buscar por titulo inexistente 'zzz'
+   Esperado: sin resultados
+   Obtenido: sin resultados
+   Resultado: OK
+
+Caso 17: Duracion total de 6 canciones (540+360+200+420+240+300)
+   Esperado: 6 canciones, 34:20
+   Obtenido: 6 canciones, 34:20
+   Resultado: OK
+
+Caso 18: Reiniciar reproduccion: la cancion actual es la cabeza
+   Esperado: El Cantante
+   Obtenido: El Cantante
+   Resultado: OK
+
+Caso 19: Avanzar a la siguiente
+   Esperado: Aguanile
+   Obtenido: Aguanile
+   Resultado: OK
+
+Caso 20: Avanzar 4 veces mas: llega a la ultima
+   Esperado: Periodico de Ayer
+   Obtenido: Periodico de Ayer
+   Resultado: OK
+
+Caso 21: Avanzar despues de la ultima (fin de lista)
+   Esperado: null
+   Obtenido: null
+   Resultado: OK
+
+Caso 22: Reiniciar reproduccion
+   Esperado: El Cantante
+   Obtenido: El Cantante
+   Resultado: OK
+
+Caso 23: Eliminar la cabeza (id 3 'El Cantante')
+   Esperado: Aguanile > Quimbara > Pedro Navaja > La Vida Es un Carnaval > Periodico de Ayer
+   Obtenido: Aguanile > Quimbara > Pedro Navaja > La Vida Es un Carnaval > Periodico de Ayer
+   Resultado: OK
+
+Caso 24: La reproduccion actual pasa a la siguiente tras borrar la cabeza
+   Esperado: Aguanile
+   Obtenido: Aguanile
+   Resultado: OK
+
+Caso 25: Eliminar la cola (id 5 'Periodico de Ayer'): la cola se actualiza
+   Esperado: cola=La Vida Es un Carnaval
+   Obtenido: cola=La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 26: Eliminar intermedio por titulo 'pedro navaja'
+   Esperado: Aguanile > Quimbara > La Vida Es un Carnaval
+   Obtenido: Aguanile > Quimbara > La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 27: Eliminar id inexistente (99)
+   Esperado: null
+   Obtenido: null
+   Resultado: OK
+
+Caso 28: El tamano y la duracion no cambian tras eliminar un id inexistente (360+200+240 s)
+   Esperado: 3 canciones, 13:20
+   Obtenido: 3 canciones, 13:20
+   Resultado: OK
+
+Caso 29: Queda un solo elemento (cabeza = cola)
+   Esperado: cabeza=La Vida Es un Carnaval, cola=La Vida Es un Carnaval
+   Obtenido: cabeza=La Vida Es un Carnaval, cola=La Vida Es un Carnaval
+   Resultado: OK
+
+Caso 30: Eliminar el unico elemento: lista vacia, cabeza y cola en null
+   Esperado: vacia=true, cabeza=null, cola=null
+   Obtenido: vacia=true, cabeza=null, cola=null
+   Resultado: OK
+
+Caso 31: Reutilizar la lista despues de vaciarla: agregar 'Oye Como Va'
+   Esperado: Oye Como Va
+   Obtenido: Oye Como Va
+   Resultado: OK
+
+===== RESUMEN =====
+Total de casos: 31 | Pasadas: 31 | Falladas: 0
+
+Process finished with exit code 0
