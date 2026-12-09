@@ -86,4 +86,4 @@ Quedan como posibles pruebas adicionales, porque no aparecen en ninguna de las d
 
 ## Autor
 
-Nombre del alumno – Materia – Fecha
+Ricardo Santiago Martinez– Materia: Estructura de Datos – 08-12-2026
